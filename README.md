@@ -138,7 +138,7 @@ Feel free to submit issues or pull requests for improvements.
 This project is open source and available under the MIT License.
 
 ## Author
-Created by Umar Khan with ❤️ using Terraform and AWS
+Created by Ayush Gupta with ❤️ using Terraform and AWS
 
 ## References
 - [Terraform AWS Provider Documentation](https://registry.terraform.io/providers/hashicorp/aws/latest/docs)
